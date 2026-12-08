@@ -1,11 +1,11 @@
 {
-  "synced_at": "2026-12-06T12:01:15",
+  "synced_at": "2026-12-08T16:16:51",
   "fitness": {
-    "ctl": 45,
-    "atl": 26,
-    "tsb": 19,
-    "trainingLoadRatio": 56,
-    "tiredRate": 25
+    "ctl": 44,
+    "atl": 22,
+    "tsb": 22,
+    "trainingLoadRatio": 50,
+    "tiredRate": 20
   },
   "zones": {
     "maxHr": 190,
